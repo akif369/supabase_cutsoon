@@ -1,0 +1,65 @@
+Setting up Edge Functions runtime...
+2026-03-15T11:53:26.084988614Z Serving functions on http://127.0.0.1:54321/functions/v1/<function-name>
+2026-03-15T11:53:26.085180413Z  - http://127.0.0.1:54321/functions/v1/api
+2026-03-15T11:53:26.085199538Z  - http://127.0.0.1:54321/functions/v1/send-booking-reminders
+2026-03-15T11:53:26.085207848Z Using supabase-edge-runtime-1.71.0 (compatible with Deno v2.1.4)
+2026-03-15T11:53:59.856246183Z Serving functions on http://127.0.0.1:54321/functions/v1/<function-name>
+2026-03-15T11:53:59.856615475Z  - http://127.0.0.1:54321/functions/v1/api
+2026-03-15T11:53:59.856640427Z  - http://127.0.0.1:54321/functions/v1/send-booking-reminders
+2026-03-15T11:53:59.856650247Z Using supabase-edge-runtime-1.71.0 (compatible with Deno v2.1.4)
+2026-03-15T11:54:07.186915034Z serving the request with supabase/functions/api
+2026-03-15T11:54:07.212699824Z serving the request with supabase/functions/api
+2026-03-15T11:54:14.144266830Z [Info] <-- GET /api/docs
+2026-03-15T11:54:14.144485537Z 
+2026-03-15T11:54:14.181843162Z [Info] --> GET /api/docs [33m404[0m 36ms
+2026-03-15T11:54:14.181917404Z 
+2026-03-15T11:54:14.234871864Z [Info] <-- GET /api/openapi.json
+2026-03-15T11:54:14.235006178Z 
+2026-03-15T11:54:14.276582051Z [Info] --> GET /api/openapi.json [33m404[0m 40ms
+2026-03-15T11:54:14.276726967Z 
+2026-03-15T11:54:34.288344749Z serving the request with supabase/functions/api
+2026-03-15T11:54:34.465880192Z serving the request with supabase/functions/api
+2026-03-15T11:54:34.521636052Z [Info] <-- GET /api/openapi.json
+2026-03-15T11:54:34.523788742Z 
+2026-03-15T11:54:34.558878982Z [Info] --> GET /api/openapi.json [33m404[0m 39ms
+2026-03-15T11:54:34.558959112Z 
+2026-03-15T11:54:34.602716896Z [Info] <-- GET /api
+2026-03-15T11:54:34.602796495Z 
+2026-03-15T11:54:34.612979959Z [Info] --> GET /api [33m404[0m 10ms
+2026-03-15T11:54:34.613147753Z 
+File change detected: C:\Users\akeef\Desktop\kmea\CUTSOON\Production\backend_001\supabase\functions\api\index.ts (WRITE)
+File change detected: C:\Users\akeef\Desktop\kmea\CUTSOON\Production\backend_001\supabase\functions\api\index.ts (WRITE)
+Setting up Edge Functions runtime...
+2026-03-15T11:54:54.120317408Z Serving functions on http://127.0.0.1:54321/functions/v1/<function-name>
+2026-03-15T11:54:54.120566345Z  - http://127.0.0.1:54321/functions/v1/api
+2026-03-15T11:54:54.120592731Z  - http://127.0.0.1:54321/functions/v1/send-booking-reminders
+2026-03-15T11:54:54.120603133Z Using supabase-edge-runtime-1.71.0 (compatible with Deno v2.1.4)
+2026-03-15T11:56:02.960011676Z Serving functions on http://127.0.0.1:54321/functions/v1/<function-name>
+2026-03-15T11:56:02.960242151Z  - http://127.0.0.1:54321/functions/v1/api
+2026-03-15T11:56:02.960263737Z  - http://127.0.0.1:54321/functions/v1/send-booking-reminders
+2026-03-15T11:56:02.960272445Z Using supabase-edge-runtime-1.71.0 (compatible with Deno v2.1.4)
+2026-03-15T11:56:30.620949759Z Serving functions on http://127.0.0.1:54321/functions/v1/<function-name>
+2026-03-15T11:56:30.621081239Z  - http://127.0.0.1:54321/functions/v1/api
+2026-03-15T11:56:30.621091901Z  - http://127.0.0.1:54321/functions/v1/send-booking-reminders
+2026-03-15T11:56:30.621096321Z Using supabase-edge-runtime-1.71.0 (compatible with Deno v2.1.4)
+2026-03-15T11:56:31.969660715Z serving the request with supabase/functions/api
+2026-03-15T11:56:31.982237137Z serving the request with supabase/functions/api
+2026-03-15T11:56:32.033389140Z serving the request with supabase/functions/api
+2026-03-15T11:56:40.595264322Z [Info] <-- GET /api/openapi.json
+2026-03-15T11:56:40.595367348Z 
+2026-03-15T11:56:40.663712715Z [Info] <-- GET /api/health
+2026-03-15T11:56:40.663824349Z 
+2026-03-15T11:56:40.749039054Z [Info] --> GET /api/openapi.json [32m200[0m 152ms
+2026-03-15T11:56:40.749443232Z 
+2026-03-15T11:56:41.167609848Z [Info] <-- GET /api/docs
+2026-03-15T11:56:41.167737135Z 
+2026-03-15T11:56:41.255173045Z [Info] --> GET /api/docs [32m200[0m 84ms
+2026-03-15T11:56:41.255356060Z 
+2026-03-15T11:56:41.465838069Z [Info] --> GET /api/health [32m200[0m 787ms
+2026-03-15T11:56:41.465916173Z 
+2026-03-15T11:56:41.475114224Z CPU time soft limit reached: isolate: 3ebb010c-ba67-44f0-872b-afa3b079e66d
+2026-03-15T11:56:41.609192194Z early termination has been triggered: isolate: 3ebb010c-ba67-44f0-872b-afa3b079e66d
+2026-03-15T11:59:59.148778150Z wall clock duration warning: isolate: 45162847-04ec-4cec-b282-cc9de2635813
+2026-03-15T11:59:59.187685942Z early termination has been triggered: isolate: 45162847-04ec-4cec-b282-cc9de2635813
+2026-03-15T12:00:00.278650280Z wall clock duration warning: isolate: d2474ad8-6c7a-4fc6-8b1b-d7fcadc06dd2
+2026-03-15T12:00:00.318850213Z early termination has been triggered: isolate: d2474ad8-6c7a-4fc6-8b1b-d7fcadc06dd2

@@ -1,0 +1,19 @@
+{
+  "name": "cutsoon-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "supabase:start": "npx supabase start",
+    "supabase:start:min": "npx supabase start -x gotrue,realtime,storage-api,imgproxy,mailpit,postgres-meta,studio,logflare,vector,supavisor",
+    "supabase:stop": "npx supabase stop",
+    "db:reset": "npx supabase db reset",
+    "dev:api": "npx supabase functions serve api --no-verify-jwt",
+    "dev:reminders": "npx supabase functions serve send-booking-reminders --no-verify-jwt",
+    "dev:api:bg": "scripts\\start-api-dev.cmd",
+    "dev:reminders:bg": "scripts\\start-reminders-dev.cmd",
+    "docs:url": "node -e \"console.log('Swagger UI: http://localhost:54321/functions/v1/api/docs')\""
+  },
+  "devDependencies": {
+    "supabase": "^2.57.10"
+  }
+}
